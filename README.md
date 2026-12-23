@@ -27,3 +27,9 @@ Connects an AI assistant to a PC and server through the Model Context Protocol. 
 
 **[AlePer](https://github.com/Alexish-AI/aleper)** · *Research prototype*  
 Experiments in browser automation. An agent asks for permission to submit a form and checks whether the site acknowledged the request.
+
+## Feedback and contact
+
+[Discussions](https://github.com/Alexish-AI/Alexish-AI/discussions) · [Ask a question](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=ideas) · [Report a bug](https://github.com/Alexish-AI/Alexish-AI/issues/new)
+
+For private inquiries and business proposals, email [contact@alexish.ru](mailto:contact@alexish.ru).
