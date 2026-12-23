@@ -27,3 +27,9 @@
 
 **[AlePer](https://github.com/Alexish-AI/aleper/blob/main/README.ru.md)** · *Исследовательский прототип*  
 Агент для браузера. Может запросить разрешение на отправку формы и проверить, подтвердил ли сайт приём заявки.
+
+## Обратная связь
+
+[Форум](https://github.com/Alexish-AI/Alexish-AI/discussions) · [Задать вопрос](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=ideas) · [Сообщить об ошибке](https://github.com/Alexish-AI/Alexish-AI/issues/new)
+
+По личным вопросам и предложениям о сотрудничестве пишите на [contact@alexish.ru](mailto:contact@alexish.ru).
