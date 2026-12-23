@@ -6,7 +6,7 @@
 
 ## На своём компьютере
 
-**[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop)** · *Рабочий прототип*  
+**[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop/blob/main/README.ru.md)** · *Рабочий прототип*  
 Персонаж на рабочем столе Windows двигается даже в паузах между репликами. Движок воспроизводит готовые клипы без генерации видео на лету.
 
 **Alexish Archive** · *Готовится к выпуску*  
