@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="1200"
+   height="232"
+   viewBox="0 0 1200 232"
+   role="img"
+   aria-labelledby="title"
+   version="1.1"
+   id="svg27"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <title
+     id="title">Alexish AI</title>
+  <defs
+     id="defs8">
+    <linearGradient
+       id="slate"
+       x1="0"
+       x2="1"
+       y1="0"
+       y2="0.35">
+      <stop
+         stop-color="#081525"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#101e39"
+         id="stop2" />
+    </linearGradient>
+    <radialGradient
+       id="light">
+      <stop
+         stop-color="#187f91"
+         stop-opacity=".38"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-color="#187f91"
+         stop-opacity="0"
+         id="stop8" />
+    </radialGradient>
+    <pattern
+       id="grid"
+       width="24"
+       height="24"
+       patternUnits="userSpaceOnUse">
+      <circle
+         cx="4"
+         cy="4"
+         r="1.25"
+         fill="#86cbe1"
+         opacity=".27"
+         id="circle8" />
+    </pattern>
+    <clipPath
+       id="frame">
+      <rect
+         width="1200"
+         height="232"
+         rx="22"
+         id="rect8" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#frame)"
+     id="g27">
+    <rect
+       width="1200"
+       height="232"
+       fill="url(#slate)"
+       id="rect9" />
+    <ellipse
+       cx="850"
+       cy="148"
+       rx="450"
+       ry="252"
+       fill="url(#light)"
+       id="ellipse9" />
+    <path
+       d="M470 0h730v232H582z"
+       fill="url(#grid)"
+       id="path9" />
+    <g
+       fill="none"
+       stroke="#28425b"
+       stroke-width="1.8"
+       id="g10">
+      <path
+         d="M490 -32l110 192q9 15 26 15h80m-192 -201 99 170q9 14 25 14h25M555 247l42 -73m-26 84 54 -94M1050 -12v34q0 12 12 12h150M950 240v-22q0 -12 12 -12h250M1010 236v-8q0 -10 12 -10h200M656 0v42q0 14 15 14h85"
+         id="path10" />
+    </g>
+    <g
+       fill="none"
+       stroke="#4c7c97"
+       stroke-width="2"
+       id="g11">
+      <path
+         d="M688 175h-34q-16 0 -16 16v50M702 56h21q16 0 16 -16v-50M1000 -14v28q0 12 12 12h42L1102 74h120M1000 119h90l48 48h80"
+         id="path11" />
+    </g>
+    <g
+       fill="#5795b0"
+       id="g13">
+      <circle
+         cx="654"
+         cy="175"
+         r="4"
+         id="circle11" />
+      <circle
+         cx="704"
+         cy="56"
+         r="4"
+         id="circle12" />
+      <circle
+         cx="1138"
+         cy="167"
+         r="4"
+         id="circle13" />
+    </g>
+    <g
+       stroke="#72dcd4"
+       stroke-width="3"
+       fill="none"
+       stroke-linecap="round"
+       id="g14">
+      <path
+         d="M708 116h90m116 0h50q18 0 28 -12l23 -28q9 -11 24 -11h32M923 116h41q18 0 28 12l23 28q9 11 24 11h32"
+         id="path13" />
+    </g>
+    <g
+       fill="#7aeedb"
+       id="g15">
+      <circle
+         cx="763"
+         cy="116"
+         r="5"
+         id="circle14" />
+      <circle
+         cx="972"
+         cy="116"
+         r="5"
+         id="circle15" />
+    </g>
+    <g
+       stroke-linejoin="round"
+       stroke-linecap="round"
+       id="g25">
+      <rect
+         x="630"
+         y="76"
+         width="98"
+         height="80"
+         rx="21"
+         fill="#15354b"
+         stroke="#508d9a"
+         stroke-width="2"
+         id="rect15" />
+      <path
+         d="M659 98h40q6 0 6 6v21q0 6 -6 6h-24l-13 9v-9h-3q-6 0 -6 -6v-21q0 -6 6 -6z"
+         stroke="#8ffce1"
+         stroke-width="3.6"
+         fill="none"
+         id="path15" />
+      <g
+         fill="#8ffce1"
+         id="g18">
+        <circle
+           cx="667"
+           cy="114"
+           r="2.8"
+           id="circle16" />
+        <circle
+           cx="679"
+           cy="114"
+           r="2.8"
+           id="circle17" />
+        <circle
+           cx="691"
+           cy="114"
+           r="2.8"
+           id="circle18" />
+      </g>
+      <rect
+         x="798"
+         y="48"
+         width="138"
+         height="138"
+         rx="34"
+         fill="#0c2236"
+         stroke="#65d6d3"
+         opacity=".38"
+         stroke-width="1.6"
+         id="rect18" />
+      <rect
+         x="807"
+         y="57"
+         width="120"
+         height="120"
+         rx="26"
+         fill="#71e4df"
+         id="rect19" />
+      <g
+         fill="none"
+         stroke="#0a2939"
+         stroke-width="5"
+         id="g20">
+        <rect
+           x="832"
+           y="90"
+           width="70"
+           height="46"
+           rx="6"
+           id="rect20" />
+        <path
+           d="M867 137v10m-15 0h30m-34 -40 8 7 -8 7m17 0h13"
+           id="path20" />
+      </g>
+      <g
+         fill="#122842"
+         stroke="#467497"
+         stroke-width="2"
+         id="g22">
+        <rect
+           x="1045"
+           y="31"
+           width="84"
+           height="68"
+           rx="17"
+           id="rect21" />
+        <rect
+           x="1045"
+           y="133"
+           width="84"
+           height="68"
+           rx="17"
+           id="rect22" />
+      </g>
+      <g
+         stroke="#92ceff"
+         stroke-width="3.2"
+         fill="none"
+         id="g24">
+        <path
+           d="M1067 55q0 -5 5 -5h11l6 7h13q5 0 5 5v14q0 5 -5 5h-30q-5 0 -5 -5zM1068 62h38"
+           id="path22" />
+        <circle
+           cx="1075"
+           cy="155"
+           r="4.6"
+           id="circle22" />
+        <circle
+           cx="1075"
+           cy="180"
+           r="4.6"
+           id="circle23" />
+        <circle
+           cx="1099"
+           cy="155"
+           r="4.6"
+           id="circle24" />
+        <path
+           d="M1075 160v15m0 -4c0 -6 24 1 24 -11"
+           id="path24" />
+      </g>
+    </g>
+    <g
+       font-family="Space Grotesk"
+       font-weight="700"
+       font-size="110"
+       letter-spacing="-6.1"
+       fill="#f3f8ff"
+       id="g26">
+      <path
+         d="M 61.98,154 82.22,77 h 25.3 l 20.24,77 H 112.8 l -4.18,-16.94 H 81.12 L 76.94,154 Z m 22.55,-30.36 h 20.68 L 95.86,86.13 H 93.88 Z M 131.34008,154 V 77 h 13.86 v 77 z m 48.02008,1.54 q -8.14,0 -14.41,-3.41 -6.16,-3.52 -9.68,-9.79 -3.41,-6.38 -3.41,-14.96 v -1.32 q 0,-8.58 3.41,-14.85 3.41,-6.38 9.57,-9.79 6.16,-3.52 14.3,-3.52 8.03,0 13.97,3.63 5.94,3.52 9.24,9.9 3.3,6.27 3.3,14.63 v 4.73 h -39.71 q 0.22,5.61 4.18,9.13 3.96,3.52 9.68,3.52 5.83,0 8.58,-2.53 2.75,-2.53 4.18,-5.61 l 11.33,5.94 q -1.54,2.86 -4.51,6.27 -2.86,3.3 -7.7,5.72 -4.84,2.31 -12.32,2.31 z m -13.31,-35.09 h 25.52 q -0.44,-4.73 -3.85,-7.59 -3.3,-2.86 -8.69,-2.86 -5.61,0 -8.91,2.86 -3.3,2.86 -4.07,7.59 z m 37.46002,33.55 19.8,-27.5 -19.58,-27.06 h 16.06 l 12.43,18.15 h 1.98 l 12.43,-18.15 h 16.06 l -19.58,27.06 19.8,27.5 h -16.28 l -12.43,-18.37 h -1.98 l -12.43,18.37 z m 63.86009,0 V 99.44 h 13.86 V 154 Z m 6.93,-60.94 q -3.74,0 -6.38,-2.42 -2.53,-2.42 -2.53,-6.38 0,-3.96 2.53,-6.38 2.64,-2.42 6.38,-2.42 3.85,0 6.38,2.42 2.53,2.42 2.53,6.38 0,3.96 -2.53,6.38 -2.53,2.42 -6.38,2.42 z m 38.89008,62.48 q -10.67,0 -17.49,-4.62 -6.82,-4.62 -8.25,-13.2 l 12.76,-3.3 q 0.77,3.85 2.53,6.05 1.87,2.2 4.51,3.19 2.75,0.88 5.94,0.88 4.84,0 7.15,-1.65 2.31,-1.76 2.31,-4.29 0,-2.53 -2.2,-3.85 -2.2,-1.43 -7.04,-2.31 l -3.08,-0.55 q -5.72,-1.1 -10.45,-2.97 -4.73,-1.98 -7.59,-5.39 -2.86,-3.41 -2.86,-8.8 0,-8.14 5.94,-12.43 5.94,-4.4 15.62,-4.4 9.13,0 15.18,4.07 6.05,4.07 7.92,10.67 l -12.87,3.96 q -0.88,-4.18 -3.63,-5.94 -2.64,-1.76 -6.6,-1.76 -3.96,0 -6.05,1.43 -2.09,1.32 -2.09,3.74 0,2.64 2.2,3.96 2.2,1.21 5.94,1.87 l 3.08,0.55 q 6.16,1.1 11.11,2.97 5.06,1.76 7.92,5.17 2.97,3.3 2.97,9.02 0,8.58 -6.27,13.31 -6.16,4.62 -16.61,4.62 z M 342.07036,154 V 77 h 13.86 v 29.15 h 1.98 q 0.88,-1.76 2.75,-3.52 1.87,-1.76 4.95,-2.86 3.19,-1.21 8.03,-1.21 6.38,0 11.11,2.97 4.84,2.86 7.48,8.03 2.64,5.06 2.64,11.88 V 154 h -13.86 v -31.46 q 0,-6.16 -3.08,-9.24 -2.97,-3.08 -8.58,-3.08 -6.38,0 -9.9,4.29 -3.52,4.18 -3.52,11.77 V 154 Z"
+         id="text25"
+         aria-label="Alexish" />
+      <path
+         d="m 424.98,154 20.24,-77 h 25.3 l 20.24,77 H 475.8 l -4.18,-16.94 h -27.5 L 439.94,154 Z m 22.55,-30.36 h 20.68 l -9.35,-37.51 h -1.98 z M 493.90008,154 V 77 h 14.52 v 77 z"
+         id="text26"
+         style="fill:#76f1d8"
+         aria-label="AI" />
+    </g>
+  </g>
+</svg>

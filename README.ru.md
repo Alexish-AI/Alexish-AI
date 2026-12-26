@@ -1,35 +1,33 @@
-# Alexish AI
+![Alexish AI](https://raw.githubusercontent.com/Alexish-AI/Alexish-AI/main/assets/alexish-ai.svg)
 
-[English](README.md) · **Русский**
+**[English](https://github.com/Alexish-AI)** · **Русский**
 
-Я создаю ИИ-помощников для бизнеса и цифровых персонажей для рабочего стола. Мне особенно интересно, как дать ИИ больше самостоятельности и при этом оставить человеку контроль над данными и действиями.
+Я создаю ИИ-помощников для разработчиков и малого бизнеса. С их помощью я разбираюсь в причинах программных сбоев, нахожу старые решения в переписке и готовлю ответы заказчикам.
 
-## На своём компьютере
+## [Alexish MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md) для Windows
 
-**[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop/blob/main/README.ru.md)** · *Рабочий прототип*  
-Персонаж на рабочем столе Windows двигается даже в паузах между репликами. Движок воспроизводит готовые клипы без генерации видео на лету.
+**[Скачать 0.7.1 для Windows x64](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/Alexish-MCP-Desktop-Setup-0.7.1.exe)** · [Установка](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#setup) · [Все 39 инструментов с примерами](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#tools)
 
-**Alexish Archive** · *Готовится к выпуску*  
-Переписка с ChatGPT, Claude, Gemini, Grok и DeepSeek в одном локальном архиве. Сохранённые чаты и вложения доступны даже при потере аккаунта.
+Подключите ChatGPT к компьютеру через туннель OpenAI. Прямо в чате можно показать ошибку в окне программы, сравнить файлы, проверить изменения в Git или поручить задачу DeepSeek Harness и сверить результат с заданием.
 
-## Клиенты и документы
+> «При экспорте снова появилась ошибка. Прочитай сообщение в открытом окне. Найди связанное событие в журнале Windows и скажи, что проверить в первую очередь. Пока ничего не меняй».
 
-**[Ника](https://github.com/Alexish-AI/alexish-nika/blob/main/README.ru.md)** · *Внутренний инструмент*  
-Помощник в Telegram для отдела продаж. Разбирает голосовые заметки и документы, помогает уточнить детали заказа и подготовить ответ клиенту.
+Desktop работает без отдельного сервера и поддерживает 11 языков. Понадобится рабочее пространство ChatGPT с доступом к пользовательским серверам MCP и туннелям. Подключать DeepSeek Harness необязательно. Python, Tk и клиент туннеля входят в установщик.
 
-**[Alexish AI Box](https://github.com/Alexish-AI/alexish-ai-box/blob/main/README.ru.md)** · *Лабораторный прототип*  
-Поиск по документам на сервере компании. Цель — дать ответ со ссылкой на источник или объяснить, каких сведений не хватает.
+**Вы сами выбираете, что показать.** Начните с одного окна в режиме «Только просмотр». Управление мышью и клавиатурой разрешается отдельно. Перед подтверждением команды PowerShell проверьте её в панели Desktop.
 
-## Когда ИИ действует сам
+[Описание выпуска](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.1) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/SHA256SUMS.txt) · [Форум MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
 
-**Alexish MCP** · *Ближайший релиз*  
-Подключает ИИ-ассистента к компьютеру и серверу через Model Context Protocol. С разрешения владельца ассистент может работать с файлами, проверять изменения в Git и запускать задачи.
+## Другие проекты
 
-**[AlePer](https://github.com/Alexish-AI/aleper/blob/main/README.ru.md)** · *Исследовательский прототип*  
-Агент для браузера. Может запросить разрешение на отправку формы и проверить, подтвердил ли сайт приём заявки.
+| Проект | Что умеет |
+| --- | --- |
+| **Alexish Archive**<br>В разработке | Собирает выгрузки ChatGPT, Claude, Gemini, Grok и DeepSeek в локальный архив. Помогает найти принятое раньше решение и открыть приложенный к переписке файл. |
+| **[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop/blob/main/README.ru.md)**<br>Рабочий прототип | Цифровой компаньон для Windows. Персонаж меняет позу в паузах между репликами. Готовые клипы воспроизводятся на центральном процессоре. |
+| **[Ника](https://github.com/Alexish-AI/alexish-nika/blob/main/README.ru.md)**<br>Ограниченный доступ | Разбирает голосовую заметку в Telegram после звонка клиенту. Выделяет детали заказа, подсказывает, каких размеров не хватает, и готовит черновик ответа. |
+| **[Alexish AI Box](https://github.com/Alexish-AI/alexish-ai-box/blob/main/README.ru.md)**<br>Лабораторный прототип | Ищет ответы в документах на сервере компании. Например, помогает проверить, относится ли гарантия к нужному артикулу, и показывает фрагмент документа. |
+| **[AlePer](https://github.com/Alexish-AI/aleper/blob/main/README.ru.md)**<br>Исследовательский прототип | Агент для браузера. Заполняет заявку на расчёт стоимости, запрашивает разрешение на отправку и проверяет, подтвердил ли сайт получение заявки. |
 
 ## Обратная связь
 
-[Форум](https://github.com/Alexish-AI/Alexish-AI/discussions) · [Задать вопрос](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=ideas) · [Сообщить об ошибке](https://github.com/Alexish-AI/Alexish-AI/issues/new)
-
-По личным вопросам и предложениям о сотрудничестве пишите на [contact@alexish.ru](mailto:contact@alexish.ru).
+[Форум](https://github.com/Alexish-AI/Alexish-AI/discussions) · [Задать вопрос](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=ideas) · [contact@alexish.ru](mailto:contact@alexish.ru)

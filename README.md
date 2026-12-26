@@ -1,35 +1,33 @@
-# Alexish AI
+![Alexish AI](https://raw.githubusercontent.com/Alexish-AI/Alexish-AI/main/assets/alexish-ai.svg)
 
-**English** · [Русский](https://github.com/Alexish-AI/Alexish-AI/blob/main/README.ru.md)
+**English** · **[Русская версия](https://github.com/Alexish-AI/Alexish-AI/blob/main/README.ru.md)**
 
-I build AI assistants for businesses and digital characters for the desktop. I’m particularly interested in how much an assistant can do on its own while people stay in control of their data and decisions.
+I build AI tools for developers and small businesses. I use them to investigate software bugs, look up past decisions and prepare replies to customers.
 
-## On your computer
+## [Alexish MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop) for Windows
 
-**[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop)** · *Working prototype*  
-A character on the Windows desktop that moves and reacts even between replies. Playback uses prepared clips, so the computer can show motion without generating video in real time.
+**[Download 0.7.1 for Windows x64](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/Alexish-MCP-Desktop-Setup-0.7.1.exe)** · [Setup guide](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#setup) · [All 39 tools with examples](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#tools)
 
-**Alexish Archive** · *Preparing for release*  
-A local archive for conversations from ChatGPT, Claude, Gemini, Grok and DeepSeek. Search saved chats and open their attachments even if you lose access to the original account.
+Connect ChatGPT to your PC through an OpenAI tunnel. Ask ChatGPT to read an error in a shared window, compare two files or review a Git diff. With DeepSeek Harness connected, you can assign a coding task and check the result in the same chat.
 
-## Working with clients and documents
+> “The export failed again. Read the message in the window I shared, look for a matching event in the Windows log and tell me what to check first. Leave everything unchanged.”
 
-**[Nika](https://github.com/Alexish-AI/alexish-nika)** · *Internal tool*  
-A Telegram assistant for sales teams. Nika helps turn voice notes and documents into questions about an order and a draft reply to the customer.
+Desktop supports 11 languages and runs without a separate server. You’ll need a ChatGPT workspace with custom MCP and tunnel access. DeepSeek Harness is optional. The installer includes Python, Tk and the tunnel client.
 
-**[Alexish AI Box](https://github.com/Alexish-AI/alexish-ai-box)** · *Lab prototype*  
-Document search on a company’s own server. The goal is to cite the evidence for an answer or explain what information is missing.
+**You choose what to share.** Start with view-only access to one window. Enable mouse and keyboard control separately. Review PowerShell commands on the PC before approving them.
 
-## When AI takes action
+[Release notes](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.1) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/SHA256SUMS.txt) · [MCP Desktop discussions](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Report a bug](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
 
-**Alexish MCP** · *Next public release*  
-Connects an AI assistant to a PC and server through the Model Context Protocol. With the owner’s permission, the assistant can work with files, review Git changes and run tasks.
+## More projects
 
-**[AlePer](https://github.com/Alexish-AI/aleper)** · *Research prototype*  
-Experiments in browser automation. An agent asks for permission to submit a form and checks whether the site acknowledged the request.
+| Project | What you can explore |
+| --- | --- |
+| **Alexish Archive**<br>In development | Search exported chats from ChatGPT, Claude, Gemini, Grok and DeepSeek in one local archive. Find an old decision and open the file that went with it. |
+| **[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop)**<br>Working prototype | A digital companion for Windows. The character shifts posture between replies using clips played on the CPU. |
+| **[Nika](https://github.com/Alexish-AI/alexish-nika)**<br>Restricted access | Send a Telegram voice note after a sales call. Nika picks out the order details, flags missing measurements and drafts a reply. |
+| **[Alexish AI Box](https://github.com/Alexish-AI/alexish-ai-box)**<br>Lab prototype | Search documents on a company server. Does a warranty apply to this exact part number? Check the source passage behind the answer. |
+| **[AlePer](https://github.com/Alexish-AI/aleper)**<br>Research prototype | A browser agent that fills in a quote request, waits for approval to send it and checks whether the site acknowledged it. |
 
 ## Feedback and contact
 
-[Discussions](https://github.com/Alexish-AI/Alexish-AI/discussions) · [Ask a question](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=ideas) · [Report a bug](https://github.com/Alexish-AI/Alexish-AI/issues/new)
-
-For private inquiries and business proposals, email [contact@alexish.ru](mailto:contact@alexish.ru).
+[Discussions](https://github.com/Alexish-AI/Alexish-AI/discussions) · [Ask a question](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/Alexish-AI/discussions/new?category=ideas) · [contact@alexish.ru](mailto:contact@alexish.ru)
