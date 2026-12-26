@@ -6,7 +6,7 @@ I build AI tools for developers and small businesses. I use them to investigate 
 
 ## [Alexish MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop) for Windows
 
-**[Download 0.7.1 for Windows x64](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/Alexish-MCP-Desktop-Setup-0.7.1.exe)** · [Setup guide](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#setup) · [All 39 tools with examples](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#tools)
+**[Download 0.7.2 for Windows x64](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.2/Alexish-MCP-Desktop-Setup-0.7.2.exe)** · [Setup guide](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#setup) · [All 39 tools with examples](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#tools)
 
 Connect ChatGPT to your PC through an OpenAI tunnel. Ask ChatGPT to read an error in a shared window, compare two files or review a Git diff. With DeepSeek Harness connected, you can assign a coding task and check the result in the same chat.
 
@@ -14,9 +14,9 @@ Connect ChatGPT to your PC through an OpenAI tunnel. Ask ChatGPT to read an erro
 
 Desktop supports 11 languages and runs without a separate server. You’ll need a ChatGPT workspace with custom MCP and tunnel access. DeepSeek Harness is optional. The installer includes Python, Tk and the tunnel client.
 
-**You choose what to share.** Start with view-only access to one window. Enable mouse and keyboard control separately. Review PowerShell commands on the PC before approving them.
+**You choose what to share.** Start with view-only access to one window. Enable mouse and keyboard control separately. Desktop asks before running arbitrary PowerShell commands by default. For a trusted connection, you can [grant access once](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.md#permissions).
 
-[Release notes](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.1) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/SHA256SUMS.txt) · [MCP Desktop discussions](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Report a bug](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
+[Release notes](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.2) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.2/SHA256SUMS.txt) · [MCP Desktop discussions](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Report a bug](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
 
 ## More projects
 

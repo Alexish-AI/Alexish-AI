@@ -6,7 +6,7 @@
 
 ## [Alexish MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md) для Windows
 
-**[Скачать 0.7.1 для Windows x64](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/Alexish-MCP-Desktop-Setup-0.7.1.exe)** · [Установка](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#setup) · [Все 39 инструментов с примерами](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#tools)
+**[Скачать 0.7.2 для Windows x64](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.2/Alexish-MCP-Desktop-Setup-0.7.2.exe)** · [Установка](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#setup) · [Все 39 инструментов с примерами](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#tools)
 
 Подключите ChatGPT к компьютеру через туннель OpenAI. Прямо в чате можно показать ошибку в окне программы, сравнить файлы, проверить изменения в Git или поручить задачу DeepSeek Harness и сверить результат с заданием.
 
@@ -14,9 +14,9 @@
 
 Desktop работает без отдельного сервера и поддерживает 11 языков. Понадобится рабочее пространство ChatGPT с доступом к пользовательским серверам MCP и туннелям. Подключать DeepSeek Harness необязательно. Python, Tk и клиент туннеля входят в установщик.
 
-**Вы сами выбираете, что показать.** Начните с одного окна в режиме «Только просмотр». Управление мышью и клавиатурой разрешается отдельно. Перед подтверждением команды PowerShell проверьте её в панели Desktop.
+**Вы сами выбираете, что показать.** Начните с одного окна в режиме «Только просмотр». Управление мышью и клавиатурой разрешается отдельно. По умолчанию Desktop запрашивает подтверждение команд PowerShell. Для доверенного подключения можно один раз включить [полный доступ без подтверждений](https://github.com/Alexish-AI/alexish-mcp-desktop/blob/main/README.ru.md#permissions).
 
-[Описание выпуска](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.1) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.1/SHA256SUMS.txt) · [Форум MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
+[Описание выпуска](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.2) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.2/SHA256SUMS.txt) · [Форум MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
 
 ## Другие проекты
 
