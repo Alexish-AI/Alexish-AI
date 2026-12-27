@@ -22,7 +22,7 @@ Desktop работает без отдельного сервера и подд�
 
 | Проект | Что умеет |
 | --- | --- |
-| **Alexish Archive**<br>В разработке | Собирает выгрузки ChatGPT, Claude, Gemini, Grok и DeepSeek в локальный архив. Помогает найти принятое раньше решение и открыть приложенный к переписке файл. |
+| **[Alexish Archive](https://github.com/Alexish-AI/alexish-archive-windows/blob/main/README.md)**<br>[Скачать 1.0.0 для Windows x64](https://github.com/Alexish-AI/alexish-archive-windows/releases/tag/v1.0.0) | Собирает выгрузки ChatGPT, Claude, Gemini, Grok и DeepSeek в локальный архив. Помогает найти принятое раньше решение и открыть приложенный к переписке файл. |
 | **[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop/blob/main/README.ru.md)**<br>Рабочий прототип | Цифровой компаньон для Windows. Персонаж меняет позу в паузах между репликами. Готовые клипы воспроизводятся на центральном процессоре. |
 | **[Ника](https://github.com/Alexish-AI/alexish-nika/blob/main/README.ru.md)**<br>Ограниченный доступ | Разбирает голосовую заметку в Telegram после звонка клиенту. Выделяет детали заказа, подсказывает, каких размеров не хватает, и готовит черновик ответа. |
 | **[Alexish AI Box](https://github.com/Alexish-AI/alexish-ai-box/blob/main/README.ru.md)**<br>Лабораторный прототип | Ищет ответы в документах на сервере компании. Например, помогает проверить, относится ли гарантия к нужному артикулу, и показывает фрагмент документа. |

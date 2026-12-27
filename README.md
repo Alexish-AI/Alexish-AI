@@ -22,7 +22,7 @@ Desktop supports 11 languages and runs without a separate server. You’ll need 
 
 | Project | What you can explore |
 | --- | --- |
-| **Alexish Archive**<br>In development | Search exported chats from ChatGPT, Claude, Gemini, Grok and DeepSeek in one local archive. Find an old decision and open the file that went with it. |
+| **[Alexish Archive](https://github.com/Alexish-AI/alexish-archive-windows/blob/main/README.en.md)**<br>[Download 1.0.0 for Windows x64](https://github.com/Alexish-AI/alexish-archive-windows/releases/tag/v1.0.0) | Search exported chats from ChatGPT, Claude, Gemini, Grok and DeepSeek in one local archive. Find an old decision and open the file that went with it. |
 | **[Alexish Desktop](https://github.com/Alexish-AI/alexish-desktop)**<br>Working prototype | A digital companion for Windows. The character shifts posture between replies using clips played on the CPU. |
 | **[Nika](https://github.com/Alexish-AI/alexish-nika)**<br>Restricted access | Send a Telegram voice note after a sales call. Nika picks out the order details, flags missing measurements and drafts a reply. |
 | **[Alexish AI Box](https://github.com/Alexish-AI/alexish-ai-box)**<br>Lab prototype | Search documents on a company server. Does a warranty apply to this exact part number? Check the source passage behind the answer. |
