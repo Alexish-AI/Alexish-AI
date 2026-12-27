@@ -1,5 +1,3 @@
-![Alexish AI](https://raw.githubusercontent.com/Alexish-AI/Alexish-AI/main/assets/alexish-ai.svg)
-
 **[English](https://github.com/Alexish-AI)** · **Русский**
 
 Я создаю ИИ-помощников для разработчиков и малого бизнеса. С их помощью я разбираюсь в причинах программных сбоев, нахожу старые решения в переписке и готовлю ответы заказчикам.
