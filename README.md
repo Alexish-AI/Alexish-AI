@@ -1,5 +1,3 @@
-![Alexish AI](https://raw.githubusercontent.com/Alexish-AI/Alexish-AI/main/assets/alexish-ai.svg)
-
 **English** · **[Русская версия](https://github.com/Alexish-AI/Alexish-AI/blob/main/README.ru.md)**
 
 I build AI tools for developers and small businesses. I use them to investigate software bugs, look up past decisions and prepare replies to customers.
