@@ -18,7 +18,9 @@ Desktop работает без отдельного сервера и подд�
 
 ## [Alexish NetScope](https://github.com/Alexish-AI/alexish-netscope-windows) для Windows
 
-**[Скачать 0.2.0 для Windows 10 и 11 (ZIP)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.2.0/Alexish-NetScope-0.2.0-Windows.zip)** · [Инструкция](https://github.com/Alexish-AI/alexish-netscope-windows#readme) · [Форум](https://github.com/Alexish-AI/alexish-netscope-windows/discussions)
+**[Скачать 0.3.0 для Windows 10 и 11 (ZIP)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.3.0/Alexish-NetScope-0.3.0-Windows.zip)** · [Инструкция](https://github.com/Alexish-AI/alexish-netscope-windows#readme) · [Форум](https://github.com/Alexish-AI/alexish-netscope-windows/discussions)
+
+**Теперь NetScope поддерживает 11 языков.** Язык интерфейса можно сменить в настройках без перезапуска. В журнале можно отдельно выбрать язык отчёта для техподдержки.
 
 Два столбика в системном трее показывают состояние интернета и VPN. Щелчок по значку открывает панель с шестью ленточными самописцами. У каждого канала три прибора. Первый показывает замер или оценку ширины канала, второй — текущий трафик в обе стороны, третий — пинг. Без VPN остаются один столбик и три самописца.
 
