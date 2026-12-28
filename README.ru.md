@@ -16,6 +16,18 @@ Desktop работает без отдельного сервера и подд�
 
 [Описание выпуска](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.2) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.2/SHA256SUMS.txt) · [Форум MCP Desktop](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
 
+## [Alexish NetScope](https://github.com/Alexish-AI/alexish-netscope-windows) для Windows
+
+**[Скачать 0.2.0 для Windows 10 и 11 (ZIP)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.2.0/Alexish-NetScope-0.2.0-Windows.zip)** · [Инструкция](https://github.com/Alexish-AI/alexish-netscope-windows#readme) · [Форум](https://github.com/Alexish-AI/alexish-netscope-windows/discussions)
+
+Два столбика в системном трее показывают состояние интернета и VPN. Щелчок по значку открывает панель с шестью ленточными самописцами. У каждого канала три прибора. Первый показывает замер или оценку ширины канала, второй — текущий трафик в обе стороны, третий — пинг. Без VPN остаются один столбик и три самописца.
+
+![15 минут записи на панели NetScope. Слева — ширина канала, трафик и пинг интернета, справа — те же показатели VPN](https://raw.githubusercontent.com/Alexish-AI/Alexish-AI/main/assets/netscope.webp)
+
+**Когда отключился VPN, работал ли сам интернет?** Нажмите **Ctrl+J** на панели и дважды щёлкните по событию в журнале. Лента покажет оба канала в момент сбоя. В журнале можно посмотреть вероятную причину и сохранить отчёт для техподдержки в HTML или TXT.
+
+Программа работает без установки и хранит историю за семь суток на вашем компьютере.
+
 ## Другие проекты
 
 | Проект | Что умеет |

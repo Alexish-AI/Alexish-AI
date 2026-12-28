@@ -16,6 +16,18 @@ Desktop supports 11 languages and runs without a separate server. You’ll need 
 
 [Release notes](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/tag/v0.7.2) · [SHA-256](https://github.com/Alexish-AI/alexish-mcp-desktop/releases/download/v0.7.2/SHA256SUMS.txt) · [MCP Desktop discussions](https://github.com/Alexish-AI/alexish-mcp-desktop/discussions) · [Report a bug](https://github.com/Alexish-AI/alexish-mcp-desktop/issues)
 
+## [Alexish NetScope](https://github.com/Alexish-AI/alexish-netscope-windows) for Windows
+
+**[Download 0.2.0 for Windows 10 and 11 (ZIP)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.2.0/Alexish-NetScope-0.2.0-Windows.zip)** · [English guide](https://github.com/Alexish-AI/alexish-netscope-windows/blob/main/README.en.md) · [Discussions](https://github.com/Alexish-AI/alexish-netscope-windows/discussions)
+
+Two meters in the Windows tray show the status of your Internet connection and VPN. Click the icon to open six strip charts on a shared timeline. Each connection has three charts showing measured or estimated download bandwidth, live traffic in both directions and latency. With VPN monitoring off, you get one meter and three charts.
+
+![NetScope showing 15 minutes of bandwidth, traffic and latency for the Internet connection on the left and VPN on the right](https://raw.githubusercontent.com/Alexish-AI/Alexish-AI/main/assets/netscope.webp)
+
+**Was your Internet connection still working when the VPN dropped?** Press **Ctrl+J** on the panel and double-click an event to see both connections side by side. The journal suggests a possible cause and lets you save an HTML or text report for support.
+
+NetScope keeps seven days of history on your PC. It runs without installation. The interface is in Russian.
+
 ## More projects
 
 | Project | What you can explore |
