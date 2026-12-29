@@ -18,9 +18,9 @@ Desktop supports 11 languages and runs without a separate server. You’ll need 
 
 ## [Alexish NetScope](https://github.com/Alexish-AI/alexish-netscope-windows) for Windows
 
-**[Download 0.3.0 for Windows 10 and 11 (ZIP)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.3.0/Alexish-NetScope-0.3.0-Windows.zip)** · [English guide](https://github.com/Alexish-AI/alexish-netscope-windows/blob/main/README.en.md) · [Discussions](https://github.com/Alexish-AI/alexish-netscope-windows/discussions)
+**[Download installer 0.3.0 (EXE)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.3.0/Alexish-NetScope-Setup-0.3.0.exe)** · **[Download portable version 0.3.0 (ZIP)](https://github.com/Alexish-AI/alexish-netscope-windows/releases/download/v0.3.0/Alexish-NetScope-0.3.0-Windows.zip)** · [English guide](https://github.com/Alexish-AI/alexish-netscope-windows/blob/main/README.en.md) · [Discussions](https://github.com/Alexish-AI/alexish-netscope-windows/discussions)
 
-**NetScope now supports 11 languages.** Change the interface language in Settings without restarting. Choose a separate language for support reports in the event journal.
+**NetScope and its installer support 11 languages.** Change the interface language in Settings without restarting. Choose a separate language for support reports in the event journal.
 
 Two meters in the Windows tray show the status of your Internet connection and VPN. Click the icon to open six strip charts on a shared timeline. Each connection has three charts showing measured or estimated download bandwidth, live traffic in both directions and latency. With VPN monitoring off, you get one meter and three charts.
 
@@ -28,7 +28,7 @@ Two meters in the Windows tray show the status of your Internet connection and V
 
 **Was your Internet connection still working when the VPN dropped?** Press **Ctrl+J** on the panel and double-click an event to see both connections side by side. The journal suggests a possible cause and lets you save an HTML or text report for support.
 
-NetScope keeps seven days of history on your PC. It runs without installation.
+Both downloads work on Windows 10 and 11 and share the same seven-day history on your PC.
 
 ## More projects
 
